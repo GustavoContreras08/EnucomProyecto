@@ -1,0 +1,70 @@
+package com.mx.Veterinarias.Entity;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
+import jakarta.persistence.Id;
+import jakarta.persistence.Table;
+
+@Entity
+@Table
+public class Veterinarias {
+
+	@Id
+	@GeneratedValue(strategy = GenerationType.IDENTITY)
+	private Integer idVeterinaria;
+	private String nombre;
+	private String direccion;
+	private Long telefono;
+	
+	public Veterinarias() {
+		
+	}
+
+	public Veterinarias(Integer idVeterinaria, String nombre, String direccion, Long telefono) {
+		super();
+		this.idVeterinaria = idVeterinaria;
+		this.nombre = nombre;
+		this.direccion = direccion;
+		this.telefono = telefono;
+	}
+
+	public Integer getIdVeterinaria() {
+		return idVeterinaria;
+	}
+
+	public void setIdVeterinaria(Integer idVeterinaria) {
+		this.idVeterinaria = idVeterinaria;
+	}
+
+	public String getNombre() {
+		return nombre;
+	}
+
+	public void setNombre(String nombre) {
+		this.nombre = nombre;
+	}
+
+	public String getDireccion() {
+		return direccion;
+	}
+
+	public void setDireccion(String direccion) {
+		this.direccion = direccion;
+	}
+
+	public Long getTelefono() {
+		return telefono;
+	}
+
+	public void setTelefono(Long telefono) {
+		this.telefono = telefono;
+	}
+
+	@Override
+	public String toString() {
+		return "Veterinarias [idVeterinaria=" + idVeterinaria + ", nombre=" + nombre + ", direccion=" + direccion
+				+ ", telefono=" + telefono + "]";
+	}
+	
+}

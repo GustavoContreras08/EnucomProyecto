@@ -1,0 +1,62 @@
+
+<main class="main">
+
+ <nav class="navbar navbar-expand-lg bg-primary" data-bs-theme="dark">
+  <div class="container-fluid">
+    
+    <div class="collapse navbar-collapse" id="navbarColor01">
+      <ul class="navbar-nav me-auto">
+       
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button" aria-haspopup="true" 
+          aria-expanded="false">Cliente <i class="bi bi-people"></i></a>
+          <div class="dropdown-menu">
+
+            <a class="dropdown-item" href="listarCliente">Listar</a>
+            <div class="dropdown-divider"></div>
+            <a class="dropdown-item" href="guardarCliente">Guardar</a>
+          </div>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button" aria-haspopup="true" 
+          aria-expanded="false">Veterinaria <i class="bi bi-hospital-fill"></i></a>
+          <div class="dropdown-menu">
+
+            <a class="dropdown-item" href="listarVeterinaria">Listar</a>
+            <div class="dropdown-divider"></div>
+            <a class="dropdown-item" href="guardarVeterinaria">Guardar</a>
+          </div>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button" aria-haspopup="true" 
+          aria-expanded="false">Mascotas <i class="bi bi-android"></i></a>
+          <div class="dropdown-menu">
+
+            <a class="dropdown-item" href="listarMascota">Listar</a>
+            <div class="dropdown-divider"></div>
+            <a class="dropdown-item" href="guardarMascota">Guardar</a>
+          </div>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button" aria-haspopup="true" 
+          aria-expanded="false">Responsables <i class="bi bi-person-badge-fill"></i></a>
+          <div class="dropdown-menu">
+
+            <a class="dropdown-item" href="listarResponsable">Listar</a>
+            <div class="dropdown-divider"></div>
+            <a class="dropdown-item" href="guardarResponsable">Guardar</a>
+          </div>
+        </li>
+
+      </ul>
+      
+    </div>
+  </div>
+</nav>
+
+</main>
+
+<router-outlet />

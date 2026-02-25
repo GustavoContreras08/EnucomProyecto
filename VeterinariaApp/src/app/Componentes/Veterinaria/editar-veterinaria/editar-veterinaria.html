@@ -1,0 +1,33 @@
+<div class="container">
+    <div class="card">
+        <div class="card-header"></div>
+            <h2>Editar Veterinarias</h2>
+    </div>
+     <div class="card-body"></div>
+        <th>Actualiza los siguientes datos de la Veterinaria</th>
+        <form>
+
+            <div class="form-group">
+                <label for="nombre">NOMBRE</label>
+                <input type="text" name="nombre" class="form-control" placeholder="Escribe el nombre de la Veterinaria"
+                [(ngModel)]="veter.nombre">
+            </div>
+
+            <div class="form-group">
+                <label for="direccion">DIRECCION</label>
+                <input type="text" name="direccion" class="form-control" placeholder="Escribe la direccion de la Veterinaria"
+                [(ngModel)]="veter.direccion">
+            </div>
+
+            <div class="form-group">
+                <label for="telefono">TELEFONO</label>
+                <input type="number" name="telefono" class="form-control" placeholder="Escribe el telefono de la Veterinaria"
+                [(ngModel)]="veter.telefono">
+            </div>
+
+            <div>
+                <button type="button" class="btn btn-success" (click)="editarDatos()">Guardar</button>
+                <button type="button" class="btn btn-danger" (click)="volver()">Cancelar</button>
+            </div>
+        </form>
+</div>

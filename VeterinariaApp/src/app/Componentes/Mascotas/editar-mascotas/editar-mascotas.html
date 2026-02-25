@@ -1,0 +1,57 @@
+<div class="container">
+    <div class="card">
+        <div class="card-header"></div>
+            <h2>Editar Mascotas</h2>
+    </div>
+     <div class="card-body"></div>
+        <th>Actualiza los siguientes datos de la Mascota</th>
+        <form>
+
+            <div class="form-group">
+                <label for="nombre">NOMBRE</label>
+                <input type="text" name="nombre" class="form-control" placeholder="Escribe el nombre de la mascota"
+                [(ngModel)]="mascota.nombre">
+            </div>
+
+            <div class="form-group">
+                <label for="raza">RAZA</label>
+                <input type="text" name="raza" class="form-control" placeholder="Escribe la raza de la mascota"
+                [(ngModel)]="mascota.raza">
+            </div>
+
+            <div class="form-group">
+                <label for="edad">EDAD</label>
+                <input type="number" name="edad" class="form-control" placeholder="Escribe la edad de la mascota"
+                [(ngModel)]="mascota.edad">
+            </div>
+
+            <div class="form-group">
+                <label for="razonCita">RAZON DE CITA</label>
+                <input type="text" name="razonCita" class="form-control" placeholder="Escribe la razon de la cita de la mascota"
+                [(ngModel)]="mascota.razonCita">
+            </div>
+
+            <div class="form-group">
+                <label for="clienteId">CLIENTE</label>
+                <input type="number" name="clienteId" class="form-control" placeholder="Escribe el id de el cliente de la mascota"
+                [(ngModel)]="mascota.clienteId">
+            </div>
+
+            <div class="form-group">
+                <label for="responsableId">RESPONSABLE</label>
+                <input type="number" name="responsableId" class="form-control" placeholder="Escribe el id de el responsableId de la mascota"
+                [(ngModel)]="mascota.responsableId">
+            </div>
+
+            <div class="form-group">
+                <label for="veterinariaId">VETERINARIA</label>
+                <input type="number" name="veterinariaId" class="form-control" placeholder="Escribe el id de la veterinaria de la mascota"
+                [(ngModel)]="mascota.veterinariaId">
+            </div>
+
+            <div>
+                <button type="button" class="btn btn-success" (click)="editarDatos()">Guardar</button>
+                <button type="button" class="btn btn-danger" (click)="volver()">Cancelar</button>
+            </div>
+        </form>
+</div>

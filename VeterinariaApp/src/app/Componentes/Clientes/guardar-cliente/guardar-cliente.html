@@ -1,0 +1,33 @@
+<div class="container">
+    <div class="card">
+        <div class="card-header"></div>
+            <h2>Registrar Clientes</h2>
+    </div>
+     <div class="card-body"></div>
+        <th>Ingresa los siguientes datos de el nuevo Cliente</th>
+        <form>
+
+            <div class="form-group">
+                <label for="nombre">NOMBRE</label>
+                <input type="text" name="nombre" class="form-control" placeholder="Escribe el nombre del cliente"
+                [(ngModel)]="cliente.nombre">
+            </div>
+
+            <div class="form-group">
+                <label for="direccion">DIRECCION</label>
+                <input type="text" name="direccion" class="form-control" placeholder="Escribe la direccion del cliente"
+                [(ngModel)]="cliente.direccion">
+            </div>
+
+            <div class="form-group">
+                <label for="contacto">CONTACTO</label>
+                <input type="number" name="contacto" class="form-control" placeholder="Escribe el contacto del cliente"
+                [(ngModel)]="cliente.contacto">
+            </div>
+
+            <div>
+                <button type="button" class="btn btn-success" (click)="guardar()">Guardar</button>
+                <button type="button" class="btn btn-danger" (click)="volver()">Cancelar</button>
+            </div>
+        </form>
+</div>
